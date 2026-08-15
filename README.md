@@ -13,26 +13,12 @@
 
 ## 🛠 Tech Stack
 
-**Language & UI**
-
-![Swift](https://img.shields.io/badge/Swift_6-F05138?style=flat-square&logo=swift&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-0071E3?style=flat-square&logo=swift&logoColor=white)
-![UIKit](https://img.shields.io/badge/UIKit-2396F3?style=flat-square&logo=uikit&logoColor=white)
-
-**Architecture & Concurrency**
-
-![TCA](https://img.shields.io/badge/TCA-4B32C3?style=flat-square)
-![Swift Concurrency](https://img.shields.io/badge/Swift_Concurrency-F05138?style=flat-square&logo=swift&logoColor=white)
-![Combine](https://img.shields.io/badge/Combine-6E56CF?style=flat-square)
-
-**Build & Infra**
-
-![Tuist](https://img.shields.io/badge/Tuist-6236FF?style=flat-square)
-![SPM](https://img.shields.io/badge/SPM-FA7343?style=flat-square&logo=swift&logoColor=white)
-![Fastlane](https://img.shields.io/badge/Fastlane-00F200?style=flat-square&logo=fastlane&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
+|                   |                                          |
+| :---------------- | :--------------------------------------- |
+| **Language & UI** | Swift 6 · SwiftUI · UIKit                |
+| **Architecture**  | TCA · Swift Concurrency · Combine        |
+| **Backend**       | Supabase · Firebase · StoreKit 2         |
+| **Build & CI**    | Tuist · SPM · Fastlane · GitHub Actions  |
 
 <br>
 
