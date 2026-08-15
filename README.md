@@ -2,7 +2,7 @@
 
 # 유재준 · Kant
 
-**iOS Developer** — Swift로 문제를 정의하고, 제품으로 증명합니다
+**iOS Developer** — from idea to App Store
 
 [![Blog](https://img.shields.io/badge/Blog-sapere4ude.tistory.com-495057?style=flat-square&logo=tistory&logoColor=white)](https://sapere4ude.tistory.com)
 [![GitHub followers](https://img.shields.io/github/followers/devk4nt?style=flat-square&color=495057)](https://github.com/devk4nt)
