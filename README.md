@@ -38,7 +38,7 @@
 
 ## ✈️ Featured — [FlyMate](https://github.com/devk4nt/FlyMate)
 
-승무원·아나운서 등 **영상면접 준비자를 위한 스터디 피드백 앱** — 기획부터 App Store 출시까지 혼자 만들었습니다.
+승무원·아나운서 등 **영상면접 준비자를 위한 스터디 피드백 앱** — 기획부터 App Store 출시까지 전 과정을 직접 진행한 프로젝트입니다.
 
 - **Swift 6** strict concurrency + **TCA** 단방향 아키텍처
 - **Tuist** 기반 4-모듈 분리 (Core / Domain / Data / Presentation)
