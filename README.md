@@ -1,6 +1,6 @@
 <div align="center">
 
-# 유재준 · Kant
+# 유재준
 
 **iOS Developer** — from idea to App Store
 
